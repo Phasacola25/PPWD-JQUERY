@@ -1,11 +1,11 @@
-/* ===== 1. Warna ===== Variabel CSS: ubah warna cukup di sini saja. */
+/* ===== 1. Warna ===== */
 :root {
   --latar: #eef3f1;
   --kartu: #ffffff;
   --teks: #1c2b27;
   --teks-pudar: #5f726c;
   --aksen: #0f766e;
-} /* Saat body diberi class "gelap" oleh JavaScript, warna berganti */
+} 
 body.gelap {
   --latar: #121a18;
   --kartu: #1b2623;
@@ -94,6 +94,17 @@ body {
   margin: 0;
   color: var(--teks-pudar);
 } /* Pesan "tidak ditemukan" disembunyikan dulu */
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+.site-footer {
+  padding: 24px 0;
+  background: #1b2623;
+  color: #fdfdfd;
+  text-align: center;
+  font-size: 0.9rem;
+}
 .pesan-kosong {
   display: none;
   color: var(--teks-pudar);
